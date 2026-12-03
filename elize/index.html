@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Elize — салон красоты, барбершоп и ногтевая студия в Люберцах</title>
+<meta name="description" content="Elize: женские и мужские стрижки, окрашивание, барбер-комплекс, маникюр, педикюр, брови и ресницы. Люберцы, ул. Воинов-Интернационалистов, 3.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Golos+Text:wght@400;500;600&display=swap">
+<style>
+  :root{
+    --bg:#FFF7F8; --card:#FFFFFF; --ink:#141414; --muted:#6B6466; --acc:#FF4D6D; --acc2:#FFD1DA; --onacc:#fff;
+    --head:'Unbounded', system-ui, sans-serif; --sans:'Golos Text', system-ui, sans-serif;
+  }
+  body.him{ --bg:#121212; --card:#1C1C1C; --ink:#F3F1EC; --muted:#A39E95; --acc:#F2A900; --acc2:#3A2F12; --onacc:#121212; }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--sans);transition:background .45s,color .45s}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+  .demo{font-size:12px;text-align:center;padding:6px;background:var(--ink);color:var(--bg)}
+
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+  .logo{font-family:var(--head);font-weight:800;font-size:24px;text-decoration:none;letter-spacing:-.5px}
+  .logo span{color:var(--acc)}
+  .switch{display:flex;background:var(--card);border:2px solid var(--ink);border-radius:999px;padding:4px;gap:4px}
+  .switch button{border:0;background:transparent;color:var(--ink);font:600 14px var(--head);padding:9px 18px;border-radius:999px;cursor:pointer;transition:.25s}
+  .switch button.on{background:var(--acc);color:var(--onacc)}
+  .hcall{font-weight:600;text-decoration:none;white-space:nowrap}
+  @media(max-width:640px){.hcall{display:none}}
+
+  .hero{padding:30px 0 60px}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:34px;align-items:stretch}
+  @media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+  .hcard{background:var(--card);border-radius:28px;padding:44px 40px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;border:2px solid var(--ink)}
+  .pill{align-self:flex-start;background:var(--acc2);color:var(--ink);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600}
+  h1{font-family:var(--head);font-weight:800;font-size:clamp(40px,6.2vw,80px);line-height:.98;letter-spacing:-2px;margin:18px 0 0}
+  h1 .acc{color:var(--acc)}
+  .hcard p{color:var(--muted);margin:0;max-width:30em}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .b{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:15px 24px;font:600 15px var(--sans);text-decoration:none;border:2px solid var(--ink);cursor:pointer;background:transparent;color:var(--ink);transition:.2s}
+  .b.acc{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+  .b:hover{transform:translateY(-2px)}
+  .hphoto{border-radius:28px;overflow:hidden;position:relative;min-height:440px;border:2px solid var(--ink)}
+  .hphoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s}
+  .hphoto img.her{opacity:1} .hphoto img.his{opacity:0}
+  body.him .hphoto img.her{opacity:0} body.him .hphoto img.his{opacity:1}
+  .sticker{position:absolute;right:18px;bottom:18px;background:var(--acc);color:var(--onacc);border-radius:20px;padding:14px 18px;font-family:var(--head);font-weight:700;line-height:1.1}
+  .sticker small{display:block;font-family:var(--sans);font-weight:500;font-size:12px;opacity:.9}
+
+  .ticker{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);overflow:hidden;white-space:nowrap;background:var(--acc);color:var(--onacc)}
+  .ticker div{display:inline-block;padding:14px 0;font-family:var(--head);font-weight:700;font-size:18px;animation:run 28s linear infinite}
+  @keyframes run{to{transform:translateX(-50%)}}
+
+  section{padding:90px 0}
+  h2{font-family:var(--head);font-weight:700;font-size:clamp(32px,4.4vw,56px);line-height:1;letter-spacing:-1.5px;margin:0 0 40px}
+  h2 .acc{color:var(--acc)}
+
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}}
+  .svc{background:var(--card);border-radius:22px;padding:26px;border:2px solid var(--ink);display:flex;flex-direction:column;gap:10px;min-height:190px}
+  .svc .ico{font-size:30px}
+  .svc h3{font-family:var(--head);font-weight:700;font-size:19px;margin:0;line-height:1.2}
+  .svc p{margin:0;color:var(--muted);font-size:15px;flex:1}
+  .svc .pr{font-family:var(--head);font-weight:700;color:var(--acc);font-size:20px}
+  .svc.hl{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+  .svc.hl p{color:var(--onacc);opacity:.85} .svc.hl .pr{color:var(--onacc)}
+  [data-for]{display:none} body:not(.him) [data-for=her]{display:flex} body.him [data-for=him]{display:flex}
+  .tline [data-for]{display:none} body:not(.him) .tline [data-for=her], body.him .tline [data-for=him]{display:inline}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  @media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat{border-radius:22px;padding:24px;background:var(--acc2)}
+  .stat b{display:block;font-family:var(--head);font-size:40px;line-height:1;margin-bottom:8px}
+  .stat span{font-size:14px;color:var(--muted)}
+  body.him .stat span{color:#D9C9A0}
+
+  .team{display:flex;flex-wrap:wrap;gap:10px}
+  .team span{border:2px solid var(--ink);border-radius:999px;padding:10px 18px;font-weight:600}
+  .team span em{font-style:normal;color:var(--muted);font-weight:400}
+
+  .strip{display:flex;gap:14px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+  .strip img{flex:none;width:280px;height:360px;object-fit:cover;border-radius:22px;scroll-snap-align:start;border:2px solid var(--ink)}
+
+  .chat{max-width:760px;display:flex;flex-direction:column;gap:14px}
+  .msg{background:var(--card);border:2px solid var(--ink);border-radius:22px 22px 22px 6px;padding:16px 20px;max-width:88%}
+  .msg:nth-child(even){align-self:flex-end;border-radius:22px 22px 6px 22px;background:var(--acc2)}
+  .msg b{display:block;font-size:13px;margin-bottom:4px}
+  .msg.neg{border-style:dashed}
+  .note{font-size:13px;color:var(--muted);margin-top:18px}
+
+  .book{display:grid;grid-template-columns:1fr 1.15fr;gap:30px}
+  @media(max-width:900px){.book{grid-template-columns:1fr}}
+  .side{display:flex;flex-direction:column;gap:14px}
+  .msgr{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--card);border:2px solid var(--ink);border-radius:22px;padding:20px 22px;text-decoration:none;font-weight:600;transition:.2s}
+  .msgr:hover{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+  .msgr small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+  .msgr:hover small{color:inherit}
+  .addr{border-radius:22px;padding:22px;background:var(--acc2)}
+  form{background:var(--card);border:2px solid var(--ink);border-radius:28px;padding:34px}
+  form h3{font-family:var(--head);font-size:26px;margin:0 0 20px}
+  .f{display:block;margin-bottom:14px;font-size:14px;font-weight:600}
+  .f input,.f select,.f textarea{display:block;width:100%;margin-top:6px;border:2px solid var(--ink);border-radius:14px;background:var(--bg);color:var(--ink);padding:13px 14px;font:16px var(--sans)}
+  .f textarea{min-height:76px;resize:vertical}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:520px){.two{grid-template-columns:1fr}}
+  .consent{display:flex;gap:10px;font-size:13.5px;color:var(--muted);margin:8px 0 20px}
+  .consent input{width:20px;height:20px;accent-color:var(--acc);flex:none}
+  .consent a{color:var(--acc);font-weight:600}
+  .err{display:none;color:#D32F2F;font-size:14px;margin:-8px 0 14px;font-weight:600}
+  body.him .err{color:#FF8A80}
+  .ok{display:none;margin-top:16px;border-radius:14px;padding:14px 16px;background:var(--acc2);font-size:14px}
+
+  footer{padding:34px 0;border-top:2px solid var(--ink);font-size:14px;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="demo">Демо-версия сайта для Elize · данные с Яндекс Карт</div>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="logo">eliz<span>e</span></a>
+    <div class="switch" role="tablist" aria-label="Для кого">
+      <button type="button" class="on" data-mode="her" role="tab">Она</button>
+      <button type="button" data-mode="him" role="tab">Он</button>
+    </div>
+    <a class="hcall" href="tel:+79995443344">+7 (999) 544-33-44</a>
+  </div>
+</header>
+
+<section class="hero" style="padding-top:20px">
+  <div class="wrap">
+    <div class="hcard">
+      <span class="pill tline"><span data-for="her">Салон красоты и ногтевая студия</span><span data-for="him">Барбершоп Elize Barber</span></span>
+      <h1 class="tline">
+        <span data-for="her">Твой <span class="acc">второй&nbsp;дом</span> красоты</span>
+        <span data-for="him">Стрижка и борода <span class="acc">за&nbsp;один&nbsp;визит</span></span>
+      </h1>
+      <p class="tline">
+        <span data-for="her">Стрижки, окрашивание, маникюр, педикюр, брови и ресницы — в одном месте в Люберцах. Гости ходят к нам годами.</span>
+        <span data-for="him">Мужской зал: стрижка, моделирование бороды, мытьё и укладка. Детские стрижки для юных клиентов — тоже здесь.</span>
+      </p>
+      <div class="btns">
+        <a class="b acc" href="#book">Записаться</a>
+        <a class="b" href="https://wa.me/79995443344" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="b" href="https://t.me/salonelize" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+    <div class="hphoto">
+      <img class="her" src="https://avatars.mds.yandex.net/get-altay/13970739/2a00000191f2a64616f7ec36f862833e9ae6/XXL" alt="Салон Elize">
+      <img class="his" src="https://avatars.mds.yandex.net/get-altay/11487452/2a000001907796653e6e44ff58235055ae03/XXL" alt="Мужской зал Elize">
+      <div class="sticker">4,8 ★<small>709 оценок на Яндексе</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker"><div>
+  СТРИЖКИ ✦ ОКРАШИВАНИЕ ✦ BARBER ✦ МАНИКЮР ✦ ПЕДИКЮР ✦ БРОВИ ✦ РЕСНИЦЫ ✦ ТАТУАЖ ✦ ЭПИЛЯЦИЯ ✦ ХОРОШЕЕ МЕСТО 2026 ✦&nbsp;
+  СТРИЖКИ ✦ ОКРАШИВАНИЕ ✦ BARBER ✦ МАНИКЮР ✦ ПЕДИКЮР ✦ БРОВИ ✦ РЕСНИЦЫ ✦ ТАТУАЖ ✦ ЭПИЛЯЦИЯ ✦ ХОРОШЕЕ МЕСТО 2026 ✦&nbsp;
+</div></div>
+
+<section id="services">
+  <div class="wrap">
+    <h2 class="tline"><span data-for="her">Услуги <span class="acc">для неё</span></span><span data-for="him">Услуги <span class="acc">для него</span></span></h2>
+    <div class="grid">
+      <div class="svc hl" data-for="her"><span class="ico">✂️</span><h3>Женская стрижка</h3><p>Стрижка под форму лица и ваш образ жизни. Исправим неудачную стрижку из другого места.</p><span class="pr">от 500 ₽</span></div>
+      <div class="svc" data-for="her"><span class="ico">🎨</span><h3>Окрашивание</h3><p>Смена цвета, в том числе из тёмного в светлый — бережно к волосам.</p><span class="pr">по прайсу</span></div>
+      <div class="svc" data-for="her"><span class="ico">💅</span><h3>Маникюр</h3><p>Аппаратный и комбинированный маникюр, покрытие, дизайн.</p><span class="pr">по прайсу</span></div>
+      <div class="svc" data-for="her"><span class="ico">🦶</span><h3>Педикюр</h3><p>Отдельный просторный кабинет педикюра.</p><span class="pr">по прайсу</span></div>
+      <div class="svc" data-for="her"><span class="ico">👁️</span><h3>Брови и ресницы</h3><p>Коррекция бровей, наращивание ресниц, татуаж.</p><span class="pr">по прайсу</span></div>
+      <div class="svc" data-for="her"><span class="ico">✨</span><h3>Эпиляция</h3><p>Косметологические услуги и эпиляция в одном салоне с вашим мастером.</p><span class="pr">по прайсу</span></div>
+
+      <div class="svc hl" data-for="him"><span class="ico">🧔</span><h3>Комплекс «Barber»</h3><p>Стрижка + моделирование бороды, мытьё и укладка.</p><span class="pr">2 000 ₽</span></div>
+      <div class="svc" data-for="him"><span class="ico">✂️</span><h3>Мужская стрижка</h3><p>Без мытья и укладки — быстро и аккуратно.</p><span class="pr">1 000 ₽</span></div>
+      <div class="svc" data-for="him"><span class="ico">👦</span><h3>Детская стрижка</h3><p>Для мальчиков до 9 лет включительно: стрижка + укладка.</p><span class="pr">900 ₽</span></div>
+      <div class="svc" data-for="him"><span class="ico">💈</span><h3>Мужские стрижки в салоне</h3><p>Простые стрижки в общем зале.</p><span class="pr">от 350 ₽</span></div>
+      <div class="svc" data-for="him"><span class="ico">🖐️</span><h3>Мужской маникюр</h3><p>Ногтевая студия работает и для мужчин.</p><span class="pr">по прайсу</span></div>
+      <div class="svc" data-for="him"><span class="ico">☕</span><h3>Кофе, пока ждёте</h3><p>Гости отдельно хвалят кофе в салоне.</p><span class="pr">в подарок</span></div>
+    </div>
+    <p class="note">Цены — с карточки салона на Яндекс Картах. Актуальный прайс уточняйте у администратора.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>4,8</b><span>рейтинг, 709 оценок</span></div>
+      <div class="stat"><b>371</b><span>отзыв на Яндекс Картах</span></div>
+      <div class="stat"><b>95%</b><span>хвалят компетентность мастеров</span></div>
+      <div class="stat"><b>100%</b><span>довольны кофе</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Мастера, <span class="acc">к&nbsp;которым идут</span></h2>
+    <div class="team">
+      <span>Кристина <em>· колорист</em></span>
+      <span>Анастасия <em>· стрижки</em></span>
+      <span>Мария <em>· педикюр</em></span>
+      <span>Равида</span><span>Мавлюда</span><span>Изабелла</span>
+      <span>Алина <em>· администратор</em></span>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="strip">
+      <img src="https://avatars.mds.yandex.net/get-altay/1618837/2a000001695fa9ceae56d261a16ff5842af2/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/1027861/2a0000018612edf753f9982e568da908166b/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/10385418/2a0000019049bbc3951e518f65b4f5ff1b38/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/13220786/2a00000191f2a583a876fd010d4e24df1e98/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/14098455/2a00000191f2a58be0965513b3eea2d8656c/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/18785127/2a0000019cf0e96edcc04b74c56ce6360796/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/13192844/2a00000190444fad200e0d0199f4534c3ca9/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/17712904/2a0000019c68a974647ff256a1a18fb5d433/XXL" alt="" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Что пишут <span class="acc">гости</span></h2>
+    <div class="chat">
+      <div class="msg"><b>Екатерина Ш.</b>Перекрасили из чёрного в светло-русый — волосы не испорчены. Спасибо мастеру Кристине и администратору Алине.</div>
+      <div class="msg"><b>Вероника Хорошкина</b>Хожу около 10 лет, для меня это второй дом. Равида, Мавлюда, Изабелла — лучшие.</div>
+      <div class="msg"><b>Светлана Арутюнян</b>Уютный и просторный кабинет педикюра, вежливый персонал. Советую мастера Марию.</div>
+      <div class="msg"><b>Алина Лазарева</b>Анастасия исправила неудачную стрижку. И расположение удобное.</div>
+    </div>
+    <p class="note">Пересказ отзывов с Яндекс Карт.</p>
+  </div>
+</section>
+
+<section id="book" style="padding-top:0">
+  <div class="wrap">
+    <h2>Запишитесь, <span class="acc">как удобно</span></h2>
+    <div class="book">
+      <div class="side">
+        <a class="msgr" href="https://wa.me/79995443344" target="_blank" rel="noopener"><span>WhatsApp<small>wa.me/79995443344</small></span><span>→</span></a>
+        <a class="msgr" href="https://t.me/salonelize" target="_blank" rel="noopener"><span>Telegram<small>@salonelize</small></span><span>→</span></a>
+        <a class="msgr" href="tel:+79995443344"><span>Позвонить<small>+7 (999) 544-33-44</small></span><span>→</span></a>
+        <div class="addr"><b>Люберцы, ул. Воинов-Интернационалистов, 3</b><br>1 этаж, рядом магазин «Дикси»</div>
+      </div>
+      <form id="form" novalidate>
+        <h3>Или оставьте заявку</h3>
+        <div class="two">
+          <label class="f">Имя<input name="name" autocomplete="given-name"></label>
+          <label class="f">Телефон<input name="phone" type="tel" autocomplete="tel" placeholder="+7"></label>
+        </div>
+        <div class="two">
+          <label class="f">Услуга
+            <select name="service" id="service">
+              <option>Женская стрижка</option><option>Окрашивание</option><option>Маникюр</option><option>Педикюр</option><option>Брови и ресницы</option>
+              <option>Комплекс «Barber»</option><option>Мужская стрижка</option><option>Детская стрижка</option>
+            </select>
+          </label>
+          <label class="f">Дата<input name="date" type="date"></label>
+        </div>
+        <label class="f">Комментарий<textarea name="comment" placeholder="Мастер, удобное время"></textarea></label>
+        <label class="consent"><input type="checkbox" name="consent">
+          <span>Даю <a href="soglasie.html" target="_blank">согласие на обработку персональных данных</a> и ознакомлен(а) с <a href="politika.html" target="_blank">политикой обработки персональных данных</a>.</span></label>
+        <div class="err" id="err"></div>
+        <button class="b acc" type="submit" style="width:100%;justify-content:center">Отправить заявку</button>
+        <div class="ok" id="ok"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© Elize, Люберцы</span>
+    <span><a href="politika.html">Политика обработки персональных данных</a> · <a href="soglasie.html">Согласие на обработку ПДн</a></span>
+  </div>
+</footer>
+
+<script>
+const btns=document.querySelectorAll('.switch button'), svc=document.getElementById('service');
+function mode(m){
+  document.body.classList.toggle('him',m==='him');
+  btns.forEach(b=>b.classList.toggle('on',b.dataset.mode===m));
+  svc.value = m==='him' ? 'Комплекс «Barber»' : 'Женская стрижка';
+}
+btns.forEach(b=>b.addEventListener('click',()=>mode(b.dataset.mode)));
+
+const form=document.getElementById('form'), err=document.getElementById('err'), ok=document.getElementById('ok');
+form.addEventListener('submit',e=>{
+  e.preventDefault(); err.style.display='none';
+  const d=new FormData(form), digits=(d.get('phone')||'').replace(/\D/g,'');
+  let m='';
+  if(!d.get('name').trim()) m='Напишите, как вас зовут.';
+  else if(digits.length<10) m='Проверьте номер телефона.';
+  else if(!form.consent.checked) m='Нужно согласие на обработку персональных данных.';
+  if(m){err.textContent=m;err.style.display='block';return;}
+  ok.innerHTML='Демо-версия: заявка никуда не отправлена. В рабочей версии она придёт администратору. Записаться сейчас — в <a href="https://wa.me/79995443344" target="_blank">WhatsApp</a> или по телефону <a href="tel:+79995443344">+7 (999) 544-33-44</a>.';
+  ok.style.display='block'; form.reset();
+});
+</script>
+</body>
+</html>

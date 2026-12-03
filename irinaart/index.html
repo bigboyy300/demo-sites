@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>IrinaArt — макияж, брови и образы невесты в Люберцах</title>
+<meta name="description" content="IrinaArt: свадебный, вечерний и дневной макияж, архитектура и ламинирование бровей, полный образ в 4 руки, обучение. Люберцы, Весенняя ул., 16. Ежедневно 10:00–23:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap">
+<style>
+  :root{
+    --bg:#0F0D0D; --bg2:#171414; --line:#2C2626; --ink:#EDE4DF; --muted:#9C908A;
+    --blush:#E3B7AA; --gold:#C9A46A;
+    --serif:'Playfair Display', Georgia, serif; --sans:'Inter', system-ui, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.65 var(--sans)}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+  .demo{font-size:12px;text-align:center;padding:6px;background:var(--blush);color:#1a1212;font-weight:500}
+
+  /* header overlays hero */
+  header{position:absolute;left:0;right:0;z-index:10}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;height:84px}
+  .mark{font-family:var(--serif);font-style:italic;font-size:26px;text-decoration:none}
+  .menu{display:flex;gap:30px;font-size:13px;letter-spacing:1.6px;text-transform:uppercase}
+  .menu a{text-decoration:none;opacity:.75}
+  .menu a:hover{opacity:1}
+  @media(max-width:820px){.menu{display:none}}
+
+  .hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;filter:saturate(.85)}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,13,13,.25) 0%,rgba(15,13,13,.2) 45%,var(--bg) 100%)}
+  .hero .wrap{position:relative;z-index:2;padding-bottom:70px;width:100%}
+  .kicker{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--blush)}
+  .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(64px,13vw,190px);line-height:.88;margin:18px 0 26px;letter-spacing:-2px}
+  .hero h1 i{color:var(--blush)}
+  .hero-bottom{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+  .hero p{max-width:440px;margin:0;color:#D6CCC6;font-size:17px}
+  .cta{display:inline-flex;align-items:center;gap:12px;padding:17px 30px;border:1px solid var(--blush);color:var(--ink);text-decoration:none;font-size:13px;letter-spacing:2px;text-transform:uppercase;transition:.25s;background:transparent;cursor:pointer;font-family:var(--sans)}
+  .cta:hover,.cta.fill{background:var(--blush);color:#1a1212}
+  .score{display:flex;gap:40px;margin-top:40px;font-size:13px;color:var(--muted)}
+  .score b{display:block;font-family:var(--serif);font-size:38px;font-weight:400;color:var(--ink);line-height:1.1}
+
+  section{padding:110px 0}
+  .label{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--blush)}
+  h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.5vw,76px);line-height:1;margin:14px 0 0;letter-spacing:-1px}
+  h2 i{color:var(--blush)}
+
+  /* chapters */
+  .chapters{border-top:1px solid var(--line);margin-top:60px}
+  .ch{display:grid;grid-template-columns:90px 1.2fr 2fr 140px;gap:28px;align-items:baseline;padding:32px 0;border-bottom:1px solid var(--line);transition:.25s}
+  .ch:hover{background:var(--bg2)}
+  .ch .no{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:20px}
+  .ch h3{font-family:var(--serif);font-weight:400;font-size:34px;margin:0}
+  .ch p{margin:0;color:var(--muted)}
+  .ch .pr{font-family:var(--serif);font-size:22px;text-align:right;color:var(--blush)}
+  @media(max-width:820px){.ch{grid-template-columns:50px 1fr;}.ch p,.ch .pr{grid-column:2;text-align:left}}
+
+  /* bride */
+  .bride{background:var(--bg2)}
+  .bride .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  @media(max-width:900px){.bride .wrap{grid-template-columns:1fr}}
+  .bride-img{position:relative}
+  .bride-img img{width:100%;aspect-ratio:4/5;object-fit:cover}
+  .bride-img span{position:absolute;bottom:-22px;right:-10px;font-family:var(--serif);font-style:italic;font-size:110px;color:var(--blush);line-height:1;opacity:.9}
+  .steps{list-style:none;padding:0;margin:40px 0 0;counter-reset:s}
+  .steps li{position:relative;padding:0 0 30px 56px;border-left:1px solid var(--line);margin-left:16px}
+  .steps li:last-child{border-color:transparent}
+  .steps li::before{counter-increment:s;content:counter(s);position:absolute;left:-17px;top:-4px;width:34px;height:34px;border-radius:50%;background:var(--bg);border:1px solid var(--blush);display:grid;place-items:center;font-family:var(--serif);color:var(--blush)}
+  .steps b{font-weight:500;display:block;font-size:17px}
+  .steps span{color:var(--muted);font-size:15px}
+  .steps em{font-style:normal;color:var(--gold)}
+
+  /* builder */
+  .builder{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;margin-top:56px}
+  @media(max-width:900px){.builder{grid-template-columns:1fr}}
+  .opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:560px){.opts{grid-template-columns:1fr}}
+  .opt{display:flex;justify-content:space-between;gap:12px;align-items:center;border:1px solid var(--line);padding:18px 18px;cursor:pointer;transition:.2s;user-select:none}
+  .opt:hover{border-color:var(--muted)}
+  .opt input{display:none}
+  .opt.on{border-color:var(--blush);background:rgba(227,183,170,.08)}
+  .opt .nm{font-size:15px}
+  .opt .pr{font-family:var(--serif);color:var(--blush);white-space:nowrap}
+  .total{border:1px solid var(--blush);padding:34px;align-self:start;position:sticky;top:24px}
+  .total .sum{font-family:var(--serif);font-size:62px;line-height:1;margin:12px 0 6px}
+  .total ul{padding:0;list-style:none;color:var(--muted);font-size:14px;min-height:40px;margin:18px 0 26px}
+  .total li{display:flex;justify-content:space-between;gap:10px;padding:4px 0}
+
+  /* gallery */
+  .masonry{columns:4;column-gap:14px;margin-top:56px}
+  .masonry img{width:100%;margin-bottom:14px;filter:grayscale(.15)}
+  @media(max-width:900px){.masonry{columns:2}}
+
+  /* reviews */
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
+  .quote{padding:36px 30px 36px 0;border-bottom:1px solid var(--line)}
+  .quote:not(:nth-child(3n)){border-right:1px solid var(--line)}
+  .quote:not(:nth-child(3n+1)){padding-left:30px}
+  .quote p{font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.45;margin:0 0 20px}
+  .quote span{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+  @media(max-width:900px){.quotes{grid-template-columns:1fr}.quote{border-right:0!important;padding-left:0!important}}
+
+  /* school */
+  .school{background:var(--blush);color:#1a1212}
+  .school .label{color:#7a3f33}
+  .school h2 i{color:#7a3f33}
+  .school .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:end}
+  @media(max-width:900px){.school .wrap{grid-template-columns:1fr}}
+  .course{border-top:1px solid rgba(26,18,18,.25);padding:20px 0;display:flex;justify-content:space-between;gap:20px}
+  .course b{font-weight:600}
+  .course small{display:block;color:#5d4440;font-size:14px}
+  .course .p{font-family:var(--serif);font-size:26px;white-space:nowrap}
+
+  /* book */
+  .book .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+  @media(max-width:900px){.book .wrap{grid-template-columns:1fr}}
+  .contacts{margin-top:36px;display:grid;gap:22px}
+  .contacts div{border-bottom:1px solid var(--line);padding-bottom:18px}
+  .contacts small{display:block;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+  .contacts a,.contacts p{font-family:var(--serif);font-size:24px;text-decoration:none;margin:0}
+  form label.f{display:block;margin-bottom:22px}
+  form label.f span{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+  form input:not([type=checkbox]),form select,form textarea{display:block;width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--ink);font:300 18px var(--sans);padding:12px 0;outline:none}
+  form input:focus,form select:focus,form textarea:focus{border-color:var(--blush)}
+  form select option{background:var(--bg)}
+  form textarea{resize:vertical;min-height:70px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  @media(max-width:560px){.two{grid-template-columns:1fr}}
+  .consent{display:flex;gap:12px;font-size:13px;color:var(--muted);margin:4px 0 26px;align-items:flex-start}
+  .consent input{width:18px;height:18px;accent-color:var(--blush);flex:none;margin-top:2px}
+  .consent a{color:var(--blush)}
+  .err{color:#ff8f86;font-size:14px;margin:-10px 0 18px;display:none}
+  .ok{display:none;margin-top:20px;border:1px solid var(--blush);padding:16px;font-size:14px}
+  .ok a{color:var(--blush)}
+
+  footer{border-top:1px solid var(--line);padding:34px 0;font-size:13px;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .fab{position:fixed;right:18px;bottom:18px;z-index:30;display:none}
+  @media(max-width:820px){.fab{display:inline-flex}}
+</style>
+</head>
+<body>
+<div class="demo">Демо-версия сайта для студии IrinaArt · данные с Яндекс Карт</div>
+
+<header>
+  <div class="wrap">
+    <a class="mark" href="#">IrinaArt</a>
+    <nav class="menu"><a href="#services">Услуги</a><a href="#bride">Невестам</a><a href="#look">Образ</a><a href="#school">Обучение</a><a href="#book">Запись</a></nav>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <img src="https://avatars.mds.yandex.net/get-altay/18148618/2a0000019bfaa2e1cce6db65affdcf4a9748/XXL" alt="Работа визажиста IrinaArt">
+  <div class="wrap">
+    <div class="kicker">Макияж · Брови · Образы · Люберцы</div>
+    <h1>Irina<i>Art</i></h1>
+    <div class="hero-bottom">
+      <p>Макияж, который держится до утра, и брови, которые выглядят естественно. Свадебные, вечерние и дневные образы — в студии или с выездом к вам.</p>
+      <a class="cta fill" href="#book">Записаться</a>
+    </div>
+    <div class="score">
+      <div><b>5,0</b>рейтинг на Яндексе</div>
+      <div><b>113</b>оценок</div>
+      <div><b>10–23</b>каждый день</div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="label">Услуги</div>
+    <h2>Что мы <i>делаем</i></h2>
+    <div class="chapters">
+      <div class="ch"><span class="no">i.</span><h3>Свадебный макияж</h3><p>Стойкий и нежный — подчёркивает естественность и держится всё торжество.</p><span class="pr">8 000 ₽</span></div>
+      <div class="ch"><span class="no">ii.</span><h3>Вечерний макияж</h3><p>Яркий и стойкий — для торжества, выпускного, важного события.</p><span class="pr">4 800 ₽</span></div>
+      <div class="ch"><span class="no">iii.</span><h3>Дневной макияж</h3><p>Подчёркивает естественную красоту — уверенность на весь день.</p><span class="pr">3 800 ₽</span></div>
+      <div class="ch"><span class="no">iv.</span><h3>Экспресс-макияж</h3><p>Лёгкий, почти незаметный — перед деловой встречей или фотосессией.</p><span class="pr">3 000 ₽</span></div>
+      <div class="ch"><span class="no">v.</span><h3>Архитектура бровей</h3><p>Форма по пропорциям лица + окрашивание краской или хной + коррекция.</p><span class="pr">1 800 ₽</span></div>
+      <div class="ch"><span class="no">vi.</span><h3>Ламинирование бровей</h3><p>Архитектура, окрашивание, коррекция и ламинирование в одной процедуре.</p><span class="pr">2 500 ₽</span></div>
+      <div class="ch"><span class="no">vii.</span><h3>Полный образ в 4 руки</h3><p>Макияж и укладка одновременно двумя мастерами — быстро и без суеты.</p><span class="pr">9 500 ₽</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="bride" class="bride">
+  <div class="wrap">
+    <div class="bride-img">
+      <img src="https://avatars.mds.yandex.net/get-altay/15712112/2a000001972c8754a8499d1f9e29d2962ddb/XXL" alt="Образ невесты" loading="lazy">
+      <span>&amp;</span>
+    </div>
+    <div>
+      <div class="label">Невестам</div>
+      <h2>Образ, в котором <i>спокойно</i></h2>
+      <ol class="steps">
+        <li><b>Репетиция образа</b><span>Примеряем варианты, подбираем цвет и стойкость под ваш день. Макияж — <em>5 500 ₽</em>, макияж + укладка — <em>10 000 ₽</em>.</span></li>
+        <li><b>День свадьбы</b><span>Полный образ невесты: макияж + укладка — <em>15 000 ₽</em>.</span></li>
+        <li><b>Ранние сборы и выезд</b><span>Выход мастера до 10:00 — <em>+1 000 ₽</em>, выезд к вам — <em>от 2 000 ₽</em>.</span></li>
+      </ol>
+      <a class="cta" href="#book" data-service="Образ невесты">Обсудить дату</a>
+    </div>
+  </div>
+</section>
+
+<section id="look">
+  <div class="wrap">
+    <div class="label">Калькулятор</div>
+    <h2>Соберите <i>свой образ</i></h2>
+    <div class="builder">
+      <div class="opts" id="opts"></div>
+      <div class="total">
+        <div class="label">Ориентировочно</div>
+        <div class="sum" id="sum">0 ₽</div>
+        <ul id="picked"><li>Выберите услуги слева</li></ul>
+        <a class="cta fill" href="#book" id="toBook">Записаться на образ</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="label">Работы</div>
+    <h2>Из <i>портфолио</i></h2>
+    <div class="masonry">
+      <img src="https://avatars.mds.yandex.net/get-altay/14763246/2a0000019599abc8b090af5369dc243a55bc/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/16312016/2a0000019be1d155f24a9571a5eadc0f8162/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/15311720/2a000001972c88194773407c8a0993936420/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/16634215/2a0000019773c83c48c5fd81eb4cf0551f71/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/15167717/2a0000019599abc5d8a0b3ab2d2cb37828ad/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/15291179/2a000001997102252d9c551b50b74ed9709c/XXL" alt="" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="label">Отзывы · Яндекс Карты</div>
+    <h2>Держится <i>до самого утра</i></h2>
+    <div class="quotes">
+      <div class="quote"><p>«Макияж держался долго, до самой ночи, Ирина волшебница».</p><span>Galiya · дневной макияж</span></div>
+      <div class="quote"><p>«Ничего не потекло, не смазалось» — несмотря на холодную дождливую погоду.</p><span>Ирина С. · образ гостьи на свадьбу</span></div>
+      <div class="quote"><p>«Локоны не распались, а держались до самого утра».</p><span>Аня Новикова · макияж и причёска на свадьбу</span></div>
+      <div class="quote"><p>«Брови выглядят ухоженно и объёмно, но при этом натурально».</p><span>Анна · брови</span></div>
+      <div class="quote"><p>«Мастер грамотно подобрала форму, учитывая пропорции лица».</p><span>Анна · архитектура и ламинирование</span></div>
+      <div class="quote"><p>«Перед процедурой Ирина пригласила к себе в студию для пробного образа».</p><span>Алена П. · свадебный образ</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="school" class="school">
+  <div class="wrap">
+    <div>
+      <div class="label">Обучение</div>
+      <h2>Научим <i>краситься для себя</i></h2>
+      <p style="margin:22px 0 0;max-width:30em">Разбираем особенности вашей внешности и виды макияжа, которые вам подходят. Все материалы на занятии предоставляются. Можно онлайн.</p>
+    </div>
+    <div>
+      <div class="course"><div><b>Макияж для себя</b><small>Экспресс-курс, 4,5 часа</small></div><span class="p">15 000 ₽</span></div>
+      <div class="course"><div><b>«Мастер-бровист»</b><small>Онлайн-курс + сертификаты</small></div><span class="p">5 000 ₽</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <div class="wrap">
+    <div>
+      <div class="label">Запись</div>
+      <h2>Ждём <i>в студии</i></h2>
+      <div class="contacts">
+        <div><small>Телефон</small><a href="tel:+79851485113">+7 (985) 148-51-13</a></div>
+        <div><small>Адрес</small><p>Люберцы, Весенняя ул., 16, 1 этаж</p></div>
+        <div><small>Часы</small><p>Ежедневно 10:00–23:00</p></div>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <div class="two">
+        <label class="f"><span>Имя</span><input name="name" autocomplete="given-name"></label>
+        <label class="f"><span>Телефон</span><input name="phone" type="tel" autocomplete="tel" placeholder="+7"></label>
+      </div>
+      <div class="two">
+        <label class="f"><span>Услуга</span>
+          <select name="service" id="service">
+            <option>Свадебный макияж</option><option>Образ невесты</option><option>Вечерний макияж</option><option>Дневной макияж</option>
+            <option>Экспресс-макияж</option><option>Брови</option><option>Полный образ в 4 руки</option><option>Обучение</option><option>Свой образ из калькулятора</option>
+          </select>
+        </label>
+        <label class="f"><span>Дата</span><input name="date" type="date"></label>
+      </div>
+      <label class="f"><span>Комментарий</span><textarea name="comment" id="comment" placeholder="Время, выезд, пожелания"></textarea></label>
+      <label class="consent"><input type="checkbox" name="consent">
+        <span>Даю <a href="soglasie.html" target="_blank">согласие на обработку персональных данных</a>, с <a href="politika.html" target="_blank">политикой обработки персональных данных</a> ознакомлен(а).</span></label>
+      <div class="err" id="err"></div>
+      <button class="cta fill" type="submit">Отправить заявку</button>
+      <div class="ok" id="ok"></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© IrinaArt, Люберцы</span>
+    <span><a href="politika.html">Политика обработки персональных данных</a> · <a href="soglasie.html">Согласие на обработку ПДн</a></span>
+  </div>
+</footer>
+<a class="cta fill fab" href="#book">Записаться</a>
+
+<script>
+const OPTS=[
+  ["Свадебный макияж",8000],["Вечерний макияж",4800],["Дневной макияж",3800],["Экспресс-макияж",3000],
+  ["Архитектура бровей",1800],["Ламинирование + архитектура",2500],["Ботокс для бровей",500],["Детский макияж",2800],
+  ["Выход мастера до 10:00",1000],["Выезд к клиенту (от)",2000]
+];
+const opts=document.getElementById('opts'), sum=document.getElementById('sum'), picked=document.getElementById('picked');
+const fmt=n=>n.toLocaleString('ru-RU')+' ₽';
+OPTS.forEach(([n,p],i)=>{
+  const l=document.createElement('label'); l.className='opt';
+  l.innerHTML=`<input type="checkbox" value="${i}"><span class="nm">${n}</span><span class="pr">${fmt(p)}</span>`;
+  l.querySelector('input').addEventListener('change',e=>{l.classList.toggle('on',e.target.checked);calc();});
+  opts.appendChild(l);
+});
+function chosen(){return [...opts.querySelectorAll('input:checked')].map(i=>OPTS[+i.value]);}
+function calc(){
+  const c=chosen(); sum.textContent=fmt(c.reduce((a,[,p])=>a+p,0));
+  picked.innerHTML=c.length?c.map(([n,p])=>`<li><span>${n}</span><span>${fmt(p)}</span></li>`).join(''):'<li>Выберите услуги слева</li>';
+}
+document.getElementById('toBook').addEventListener('click',()=>{
+  const c=chosen(); if(!c.length) return;
+  document.getElementById('service').value='Свой образ из калькулятора';
+  document.getElementById('comment').value='Образ: '+c.map(x=>x[0]).join(', ')+' (≈ '+sum.textContent+')';
+});
+document.querySelectorAll('[data-service]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('service').value=a.dataset.service;}));
+
+const form=document.getElementById('form'), err=document.getElementById('err'), ok=document.getElementById('ok');
+form.addEventListener('submit',e=>{
+  e.preventDefault(); err.style.display='none';
+  const d=new FormData(form), digits=(d.get('phone')||'').replace(/\D/g,'');
+  let m='';
+  if(!d.get('name').trim()) m='Как к вам обращаться?';
+  else if(digits.length<10) m='Проверьте номер телефона.';
+  else if(!form.consent.checked) m='Отметьте согласие на обработку персональных данных — без него заявку принять нельзя.';
+  if(m){err.textContent=m;err.style.display='block';return;}
+  ok.innerHTML='Демо-версия: заявка никуда не отправлена. В рабочей версии она сразу придёт Ирине. Записаться сейчас — <a href="tel:+79851485113">+7 (985) 148-51-13</a>.';
+  ok.style.display='block'; form.reset();
+});
+</script>
+</body>
+</html>

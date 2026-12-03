@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Салон красоты на Толстого — Люберцы</title>
+<meta name="description" content="Салон красоты на ул. Льва Толстого, 16А в Люберцах: стрижки, окрашивание Schwarzkopf, маникюр, педикюр, косметология, массаж. Ежедневно 10:00–20:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+  :root{
+    --cream:#F6EFE7; --paper:#FBF7F2; --sand:#E9DCCB; --ink:#2E2A22; --muted:#6F665A;
+    --terra:#B5573A; --terra-dark:#8F3F27; --olive:#5B6146;
+    --serif:'Cormorant Garamond', Georgia, serif; --sans:'Manrope', system-ui, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 var(--sans)}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+
+  /* top */
+  .top{position:sticky;top:0;z-index:20;background:rgba(246,239,231,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--sand)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+  .logo{font-family:var(--serif);font-size:26px;font-weight:600;text-decoration:none;letter-spacing:.2px}
+  .logo i{color:var(--terra);font-style:italic}
+  .nav{display:flex;gap:26px;font-size:14px;font-weight:500}
+  .nav a{text-decoration:none;color:var(--muted)}
+  .nav a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 24px;font:600 15px var(--sans);cursor:pointer;text-decoration:none;transition:.2s}
+  .btn-terra{background:var(--terra);color:#fff}
+  .btn-terra:hover{background:var(--terra-dark)}
+  .btn-line{border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
+  .btn-line:hover{background:var(--ink);color:var(--cream)}
+  @media(max-width:860px){.nav{display:none}}
+
+  /* hero */
+  .hero{padding:64px 0 56px}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+  .eyebrow{font-size:13px;letter-spacing:2.5px;text-transform:uppercase;color:var(--olive);font-weight:600}
+  h1{font-family:var(--serif);font-weight:500;font-size:clamp(44px,6.2vw,78px);line-height:1.02;margin:16px 0 22px}
+  h1 em{color:var(--terra)}
+  .lead{font-size:18px;color:var(--muted);max-width:30em;margin:0 0 30px}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+  .facts{display:flex;gap:34px;margin-top:40px;padding-top:26px;border-top:1px solid var(--sand)}
+  .facts b{display:block;font-family:var(--serif);font-size:34px;font-weight:600;line-height:1}
+  .facts span{font-size:13px;color:var(--muted)}
+  .collage{position:relative;height:540px}
+  .collage img{position:absolute;object-fit:cover;border-radius:4px;box-shadow:0 18px 40px rgba(46,42,34,.18)}
+  .collage .a{width:64%;height:78%;right:0;top:0;border-radius:200px 200px 4px 4px}
+  .collage .b{width:46%;height:46%;left:0;bottom:0;border:8px solid var(--cream)}
+  .badge{position:absolute;left:8%;top:10%;background:var(--paper);padding:14px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.08);font-size:13px;max-width:190px}
+  .badge b{display:block;font-family:var(--serif);font-size:18px}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.collage{height:420px}}
+
+  section{padding:84px 0}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+  h2{font-family:var(--serif);font-weight:500;font-size:clamp(36px,4.4vw,54px);line-height:1.05;margin:8px 0 0}
+  h2 em{color:var(--terra)}
+
+  /* directions */
+  .dirs{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--sand);border:1px solid var(--sand)}
+  .dir{background:var(--paper);padding:28px 24px 30px;min-height:210px;display:flex;flex-direction:column}
+  .dir .n{font-family:var(--serif);font-size:15px;color:var(--terra)}
+  .dir h3{font-family:var(--serif);font-size:27px;font-weight:600;margin:10px 0 8px;line-height:1.1}
+  .dir p{font-size:14px;color:var(--muted);margin:0 0 16px;flex:1}
+  .dir .from{font-weight:600;font-size:14px}
+  @media(max-width:900px){.dirs{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.dirs{grid-template-columns:1fr}}
+
+  /* prices */
+  .prices{background:var(--paper)}
+  .price-tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap}
+  .tab{border:1px solid var(--sand);background:transparent;border-radius:999px;padding:9px 16px;font:500 14px var(--sans);cursor:pointer;color:var(--ink)}
+  .tab.on{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+  .search{margin-left:auto;min-width:240px;border:1px solid var(--sand);background:var(--cream);border-radius:999px;padding:10px 18px;font:15px var(--sans)}
+  @media(max-width:700px){.search{margin-left:0;width:100%}}
+  .plist{columns:2;column-gap:56px}
+  @media(max-width:760px){.plist{columns:1}}
+  .pitem{break-inside:avoid;display:flex;align-items:baseline;gap:10px;padding:13px 0;border-bottom:1px dotted #CBBBA6}
+  .pitem .t{flex:1}
+  .pitem .t small{display:block;color:var(--muted);font-size:12.5px}
+  .pitem .p{font-family:var(--serif);font-size:21px;font-weight:600;white-space:nowrap}
+  .pnote{margin-top:22px;font-size:13px;color:var(--muted)}
+  .empty{color:var(--muted);padding:20px 0}
+
+  /* masters */
+  .masters{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+  .master{border-top:2px solid var(--ink);padding-top:16px}
+  .master .ini{width:56px;height:56px;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-family:var(--serif);font-size:26px;color:var(--terra);margin-bottom:14px}
+  .master h3{margin:0;font-family:var(--serif);font-size:25px;font-weight:600}
+  .master p{margin:4px 0 0;font-size:14px;color:var(--muted)}
+  @media(max-width:900px){.masters{grid-template-columns:repeat(2,1fr)}}
+
+  /* gallery */
+  .gal{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:150px;gap:10px}
+  .gal img{width:100%;height:100%;object-fit:cover;border-radius:3px}
+  .gal img:nth-child(1){grid-column:span 2;grid-row:span 2}
+  .gal img:nth-child(4){grid-column:span 2}
+  .gal img:nth-child(6){grid-column:span 2;grid-row:span 2}
+  @media(max-width:760px){.gal{grid-template-columns:repeat(2,1fr)}.gal img{grid-column:auto!important;grid-row:auto!important}}
+
+  /* reviews */
+  .reviews{background:var(--olive);color:#F3EEE2}
+  .reviews h2 em{color:#F1C7A8}
+  .rv-track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(300px,1fr);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+  .rv{scroll-snap-align:start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:4px;padding:26px}
+  .rv q{display:block;font-family:var(--serif);font-size:21px;line-height:1.35;quotes:"«" "»"}
+  .rv .who{margin-top:18px;font-size:13px;opacity:.8}
+  .rating{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+  .rating .big{font-family:var(--serif);font-size:64px;line-height:1}
+  .stars{color:#F1C7A8;letter-spacing:3px}
+
+  /* booking */
+  .book .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px}
+  @media(max-width:860px){.book .wrap{grid-template-columns:1fr}}
+  .info dl{margin:26px 0 0;display:grid;grid-template-columns:110px 1fr;gap:12px 18px;font-size:15px}
+  .info dt{color:var(--muted)}
+  .info dd{margin:0;font-weight:500}
+  .map{margin-top:28px;border-radius:4px;overflow:hidden;height:260px;background:var(--sand)}
+  .map iframe{width:100%;height:100%;border:0}
+  form{background:var(--paper);padding:34px;border-radius:4px;border:1px solid var(--sand)}
+  form h3{font-family:var(--serif);font-size:32px;font-weight:600;margin:0 0 6px}
+  form .sub{color:var(--muted);font-size:14px;margin:0 0 22px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:520px){.row{grid-template-columns:1fr}}
+  label.f{display:block;font-size:13px;font-weight:600;margin-bottom:14px}
+  label.f input,label.f select,label.f textarea{display:block;width:100%;margin-top:6px;border:1px solid #D8C9B6;background:#fff;border-radius:8px;padding:12px 14px;font:15px var(--sans);color:var(--ink)}
+  label.f textarea{min-height:80px;resize:vertical}
+  .consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted);margin:6px 0 20px}
+  .consent input{margin-top:3px;width:17px;height:17px;accent-color:var(--terra);flex:none}
+  .consent a{color:var(--terra)}
+  .ok{display:none;margin-top:16px;padding:14px 16px;border-radius:8px;background:#EEF0E6;font-size:14px}
+  .err{color:#B3261E;font-size:13px;margin:-6px 0 14px;display:none}
+
+  footer{border-top:1px solid var(--sand);padding:30px 0;font-size:13px;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a{color:var(--muted)}
+  .demo{background:var(--ink);color:var(--cream);text-align:center;font-size:12.5px;padding:7px 12px}
+</style>
+</head>
+<body>
+
+<div class="demo">Демо-версия сайта, подготовленная для салона. Данные — с Яндекс Карт.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#" class="logo">Салон <i>на Толстого</i></a>
+    <nav class="nav">
+      <a href="#services">Услуги</a><a href="#prices">Цены</a><a href="#team">Мастера</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
+    </nav>
+    <a href="#book" class="btn btn-terra">Записаться</a>
+  </div>
+</header>
+
+<section class="hero" style="padding-top:64px">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Люберцы · ул. Льва Толстого, 16А</div>
+      <h1>Салон, куда <em>возвращаются</em> годами</h1>
+      <p class="lead">Стрижки и окрашивание на красителях Schwarzkopf, маникюр и педикюр, уходовая и аппаратная косметология, массаж. Мастера помнят ваш оттенок и вашу стрижку.</p>
+      <div class="hero-cta">
+        <a href="#book" class="btn btn-terra">Записаться онлайн</a>
+        <a href="tel:+79255505747" class="btn btn-line">+7 (925) 550-57-47</a>
+      </div>
+      <div class="facts">
+        <div><b>4,8</b><span>473 оценки на Яндексе</span></div>
+        <div><b>10–20</b><span>ежедневно</span></div>
+        <div><b>9</b><span>направлений</span></div>
+      </div>
+    </div>
+    <div class="collage">
+      <img class="a" src="https://avatars.mds.yandex.net/get-altay/15286626/2a00000198a96a19cca3b52377e2c531b9ee/XXL" alt="Интерьер салона" loading="eager">
+      <img class="b" src="https://avatars.mds.yandex.net/get-altay/16113897/2a00000198a96932eed35619ce2655f2dd60/XXL" alt="Работа мастера" loading="eager">
+      <div class="badge"><b>Хорошее место 2026</b>награда Яндекс Карт по отзывам гостей</div>
+    </div>
+  </div>
+</section>
+
+<section id="services" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Направления</div><h2>Всё для красоты <em>в одном месте</em></h2></div>
+      <a href="#prices" class="btn btn-line">Смотреть все цены</a>
+    </div>
+    <div class="dirs">
+      <div class="dir"><span class="n">01</span><h3>Окрашивание</h3><p>От тонирования до Air Touch, шатуша и балаяжа. Укладка в подарок к окрашиванию.</p><span class="from">от 2 000 ₽</span></div>
+      <div class="dir"><span class="n">02</span><h3>Стрижки</h3><p>Женские, мужские и детские стрижки, оформление бороды, вечерние укладки.</p><span class="from">от 350 ₽</span></div>
+      <div class="dir"><span class="n">03</span><h3>Ногти</h3><p>Маникюр, педикюр, гель-лак, наращивание, SPA-уход с парафином.</p><span class="from">от 300 ₽</span></div>
+      <div class="dir"><span class="n">04</span><h3>Косметология</h3><p>Чистки, пилинги, микротоки, микродермабразия, холодная плазма.</p><span class="from">от 1 000 ₽</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="prices" class="prices">
+  <div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">Прайс</div><h2>Цены <em>без сюрпризов</em></h2></div></div>
+    <div class="price-tools">
+      <div class="tabs" id="tabs"></div>
+      <input class="search" id="search" type="search" placeholder="Найти услугу, например «педикюр»">
+    </div>
+    <div class="plist" id="plist"></div>
+    <p class="pnote">Цены с Яндекс Карт, итоговая стоимость окрашивания зависит от длины и густоты волос. Полный прайс — у администратора.</p>
+  </div>
+</section>
+
+<section id="team">
+  <div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">Команда</div><h2>Мастера, которых <em>хвалят по имени</em></h2></div></div>
+    <div class="masters">
+      <div class="master"><div class="ini">Н</div><h3>Наталья</h3><p>Окрашивание и стрижки</p></div>
+      <div class="master"><div class="ini">С</div><h3>Светлана</h3><p>Стрижки</p></div>
+      <div class="master"><div class="ini">Г</div><h3>Гоар</h3><p>Маникюр и педикюр</p></div>
+      <div class="master"><div class="ini">Ю</div><h3>Юлия</h3><p>Косметолог</p></div>
+      <div class="master"><div class="ini">М</div><h3>Марина</h3><p>Администратор</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="gal">
+      <img src="https://avatars.mds.yandex.net/get-altay/1464052/2a00000184e177e7b0b655d948507cb1e0da/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/20308240/2a0000019edcf7a6489bc0b3c17529ce7453/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/6319069/2a000001803c9cb2a13861c54ac4639a656d/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/5179687/2a0000018230120c97e99583f2cc81ccbbe6/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/10702222/2a0000018a995813d7323ae3fe3c2e18b4a6/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/7979184/2a000001861b69476b852fb55b4a80780d99/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/15053227/2a000001963f9dc237248efef6a87a56520f/XXL" alt="" loading="lazy">
+      <img src="https://avatars.mds.yandex.net/get-altay/16105135/2a00000198a96984a39480ee70a4e357c7eb/XXL" alt="" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow" style="color:#D8DCC4">Отзывы с Яндекс Карт</div><h2>Говорят <em>гости салона</em></h2></div>
+      <div class="rating"><span class="big">4,8</span><div><div class="stars">★★★★★</div><div style="font-size:13px;opacity:.8">209 отзывов · 473 оценки</div></div></div>
+    </div>
+    <div class="rv-track">
+      <div class="rv"><q>Люблю салон на ул. Л. Толстого. Мне кажется, я знаю его тысячу лет.</q><div class="who">Олесья · 25 августа</div></div>
+      <div class="rv"><q>Мастер знает своё дело, помнит, какой тон мне нужен, и разводить краску начинает, едва меня видит.</q><div class="who">Татьяна О. · о мастере Наталье</div></div>
+      <div class="rv"><q>Раньше ездила в Москву, теперь я только в этот салон хожу.</q><div class="who">Марина Гашимова · маникюр и педикюр у Гоар</div></div>
+      <div class="rv"><q>Великолепный косметолог Юлия, её уходовая косметология выше всех похвал.</q><div class="who">Елена Пуляева · 6 апреля</div></div>
+      <div class="rv"><q>Всё очень аккуратно, инструменты идеально чистые и дезинфицированные.</q><div class="who">Диана · 19 июня</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <div class="wrap">
+    <div class="info" id="contacts">
+      <div class="eyebrow">Контакты</div>
+      <h2>Ждём вас <em>на Толстого</em></h2>
+      <dl>
+        <dt>Адрес</dt><dd>Люберцы, ул. Льва Толстого, 16А, 2 этаж</dd>
+        <dt>Рядом</dt><dd>ост. «Улица Толстого» — 74 м</dd>
+        <dt>Часы</dt><dd>Ежедневно 10:00–20:00</dd>
+        <dt>Телефоны</dt><dd><a href="tel:+79255505747">+7 (925) 550-57-47</a><br><a href="tel:+74955583725">+7 (495) 558-37-25</a></dd>
+      </dl>
+      <div class="map"><iframe src="https://yandex.ru/map-widget/v1/?ll=37.897631%2C55.699640&z=16&pt=37.897631%2C55.699640%2Cpm2rdm" title="Салон на карте" loading="lazy"></iframe></div>
+    </div>
+
+    <form id="form" novalidate>
+      <h3>Запись к мастеру</h3>
+      <p class="sub">Оставьте заявку — администратор перезвонит и подберёт удобное время.</p>
+      <div class="row">
+        <label class="f">Имя<input name="name" autocomplete="given-name" required></label>
+        <label class="f">Телефон<input name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></label>
+      </div>
+      <div class="row">
+        <label class="f">Услуга
+          <select name="service">
+            <option>Окрашивание</option><option>Стрижка</option><option>Маникюр</option><option>Педикюр</option>
+            <option>Косметология</option><option>Массаж</option><option>Депиляция</option><option>Пока не знаю</option>
+          </select>
+        </label>
+        <label class="f">Желаемая дата<input name="date" type="date"></label>
+      </div>
+      <label class="f">Комментарий<textarea name="comment" placeholder="К какому мастеру, удобное время"></textarea></label>
+      <label class="consent"><input type="checkbox" name="consent" required>
+        <span>Я даю <a href="soglasie.html" target="_blank">согласие на обработку персональных данных</a> и ознакомлен(а) с <a href="politika.html" target="_blank">политикой обработки персональных данных</a>.</span></label>
+      <div class="err" id="err"></div>
+      <button class="btn btn-terra" type="submit" style="width:100%">Отправить заявку</button>
+      <div class="ok" id="ok"></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© Салон красоты на Толстого, Люберцы</span>
+    <span><a href="politika.html">Политика обработки персональных данных</a> · <a href="soglasie.html">Согласие на обработку ПДн</a></span>
+  </div>
+</footer>
+
+<script>
+const PRICES = {
+  "Окрашивание": [
+    ["Тонирование, короткие","2 000"],["Тонирование, длинные","3 000"],
+    ["Окрашивание корней","2 000","укладка в подарок"],["Окрашивание в 1 тон, короткие","3 000"],
+    ["Окрашивание в 1 тон, средние","3 500"],["Окрашивание в 1 тон, длинные","4 000"],
+    ["Мелирование, средние","4 000"],["Мелирование + тонирование + стрижка, средние","7 700","укладка в подарок"],
+    ["Шатуш, омбре, балаяж, средние","6 500"],["Air Touch, длинные","10 000"],
+    ["Декапирование (смывка)","1 500"],["Экспресс-уход для волос","650"]
+  ],
+  "Стрижки": [
+    ["Женская стрижка, короткие","1 000"],["Женская стрижка, средние","1 200"],["Женская стрижка, длинные","1 500"],
+    ["Подравнивание или создание чёлки","400"],["Вечерняя укладка","3 000"],["Детская стрижка до 6 лет","700"],
+    ["Мужская стрижка машинкой","350"],["Модельная мужская стрижка","900"],["Оформление бороды","500"]
+  ],
+  "Маникюр": [
+    ["Маникюр классический","1 000"],["Маникюр + гель-лак со снятием","2 300"],
+    ["Маникюр + гель-лак + укрепление","3 300"],["Наращивание + гель-лак","3 500"],
+    ["Мужской маникюр","1 300"],["Детский маникюр","300"],["SPA-уход с парафином","500"]
+  ],
+  "Педикюр": [
+    ["Классический педикюр","2 000"],["Аппаратный педикюр","2 500"],["Аппаратный педикюр + гель-лак","3 000"],
+    ["Экспресс-педикюр пальчиков + гель-лак","1 900"],["Мужской педикюр","2 500"]
+  ],
+  "Косметология": [
+    ["Комбинированная чистка лица","3 500"],["УЗ-чистка лица","3 500"],["Мужская чистка лица","4 500"],
+    ["Микротоки: лицо + шея","3 500"],["Микротоки: лицо + шея + декольте","6 000"],
+    ["Микродермабразия: лицо","2 500"],["Карбокситерапия","3 000"],["Жёлтый пилинг","6 000","акция"],
+    ["Холодная плазма: омоложение лица","10 000"],["Удаление папилломы, 1 шт.","250"]
+  ],
+  "Массаж": [
+    ["Массаж спины, женский","1 800"],["Классический общий, женский","3 500"],["Лимфодренажный, женский","4 400"],
+    ["Антицеллюлитный","3 500"],["Массаж лица пластический","3 500"],["Шейно-воротниковая зона, женский","1 100"]
+  ],
+  "Депиляция": [
+    ["Лицо, 1 зона","350"],["Подмышки","700"],["Ноги до колен","800"],["Ноги полностью","1 600"],["Бикини","2 000"],["Глубокое бикини","2 500"]
+  ]
+};
+const tabsEl=document.getElementById('tabs'), list=document.getElementById('plist'), search=document.getElementById('search');
+let current="Окрашивание";
+Object.keys(PRICES).forEach(k=>{
+  const b=document.createElement('button'); b.className='tab'+(k===current?' on':''); b.textContent=k; b.type='button';
+  b.onclick=()=>{current=k; search.value=''; [...tabsEl.children].forEach(x=>x.classList.toggle('on',x===b)); render();};
+  tabsEl.appendChild(b);
+});
+function row([t,p,n]){return `<div class="pitem"><div class="t">${t}${n?`<small>${n}</small>`:''}</div><div class="p">${p} ₽</div></div>`}
+function render(){
+  const q=search.value.trim().toLowerCase();
+  let items = q ? Object.values(PRICES).flat().filter(i=>i[0].toLowerCase().includes(q)) : PRICES[current];
+  [...tabsEl.children].forEach(x=>x.classList.toggle('on',!q && x.textContent===current));
+  list.innerHTML = items.length ? items.map(row).join('') : '<div class="empty">Такой услуги в прайсе нет — уточните у администратора.</div>';
+}
+search.addEventListener('input',render); render();
+
+const form=document.getElementById('form'), err=document.getElementById('err'), ok=document.getElementById('ok');
+form.addEventListener('submit',e=>{
+  e.preventDefault(); err.style.display='none';
+  const d=new FormData(form), digits=(d.get('phone')||'').replace(/\D/g,'');
+  let m='';
+  if(!d.get('name').trim()) m='Укажите имя.';
+  else if(digits.length<10) m='Проверьте номер телефона.';
+  else if(!form.consent.checked) m='Без согласия на обработку персональных данных мы не можем принять заявку.';
+  if(m){err.textContent=m; err.style.display='block'; return;}
+  ok.innerHTML='Это демо-версия сайта: заявка никуда не отправлена. В рабочей версии она сразу придёт администратору. Записаться сейчас можно по телефону <a href="tel:+79255505747">+7 (925) 550-57-47</a>.';
+  ok.style.display='block'; form.reset();
+});
+</script>
+</body>
+</html>
