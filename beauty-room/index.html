@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Beauty Room — косметология в Люберцах</title>
+<meta name="description" content="Beauty Room: косметолог Фатима, биоревитализация, плазмолифтинг, мезотерапия, уходовые программы. Люберцы, Весенняя ул., 10. Ежедневно 10:00–18:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,300;0,7..72,400;1,7..72,300&family=Onest:wght@400;500;600&display=swap">
+<style>
+  :root{
+    --bg:#F7F8F5; --white:#FFFFFF; --line:#DCE3DE; --ink:#1F3B37; --muted:#5F726D; --sage:#8FA89B; --mint:#E3ECE6; --warn:#1F3B37;
+    --serif:'Literata', Georgia, serif; --sans:'Onest', system-ui, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans)}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .demo{font-size:12px;text-align:center;padding:6px;background:var(--mint);color:var(--muted)}
+
+  .layout{display:grid;grid-template-columns:270px 1fr;min-height:100vh}
+  aside{position:sticky;top:0;height:100vh;border-right:1px solid var(--line);padding:34px 28px;display:flex;flex-direction:column;gap:30px;background:var(--white)}
+  .brand{font-family:var(--serif);font-size:28px;font-weight:300;letter-spacing:.5px;text-decoration:none}
+  .brand small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--sage);margin-top:4px}
+  aside nav{display:flex;flex-direction:column;gap:2px}
+  aside nav a{text-decoration:none;color:var(--muted);padding:9px 12px;border-radius:8px;font-size:15px;transition:.2s}
+  aside nav a:hover,aside nav a.on{background:var(--mint);color:var(--ink)}
+  .side-foot{margin-top:auto;font-size:14px;color:var(--muted)}
+  .side-foot a{display:block;font-weight:600;color:var(--ink);text-decoration:none;font-size:16px;margin-bottom:4px}
+  .btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;background:var(--ink);color:#fff;border:0;border-radius:10px;padding:14px 22px;font:500 15px var(--sans);text-decoration:none;cursor:pointer;transition:.2s}
+  .btn:hover{background:#2D524C}
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+  .mtop{display:none}
+  @media(max-width:900px){
+    .layout{grid-template-columns:1fr} aside{display:none}
+    .mtop{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+  }
+
+  main{min-width:0}
+  .warn{background:var(--warn);color:#fff;text-align:center;font-size:13px;letter-spacing:1px;text-transform:uppercase;padding:10px 16px}
+  .inner{max-width:980px;padding:0 56px}
+  @media(max-width:700px){.inner{padding:0 20px}}
+  section{padding:80px 0;border-bottom:1px solid var(--line)}
+
+  .hero{padding:70px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:center}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+  .over{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--sage);font-weight:600}
+  h1{font-family:var(--serif);font-weight:300;font-size:clamp(40px,5.2vw,64px);line-height:1.08;margin:14px 0 20px}
+  h1 i{color:var(--sage)}
+  .hero p{color:var(--muted);font-size:17px;margin:0 0 28px;max-width:32em}
+  .hero-img{position:relative}
+  .hero-img img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:200px 200px 16px 16px}
+  .chip{position:absolute;left:-20px;bottom:30px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:13px;box-shadow:0 12px 30px rgba(31,59,55,.08)}
+  .chip b{display:block;font-family:var(--serif);font-size:24px;font-weight:400}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+
+  h2{font-family:var(--serif);font-weight:300;font-size:clamp(32px,3.8vw,46px);line-height:1.1;margin:10px 0 34px}
+  h2 i{color:var(--sage)}
+
+  .doc{display:grid;grid-template-columns:220px 1fr;gap:40px;align-items:start}
+  @media(max-width:700px){.doc{grid-template-columns:1fr}}
+  .doc img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%}
+  .doc h3{font-family:var(--serif);font-weight:400;font-size:30px;margin:0 0 6px}
+  .doc .role{color:var(--sage);font-weight:600;font-size:14px;margin-bottom:16px}
+  .doc ul{padding-left:18px;color:var(--muted);margin:0}
+  .lic{margin-top:18px;font-size:13px;color:var(--muted)}
+  mark.fill{background:#FFE58A;color:#1a1a1a;padding:0 4px;border-radius:3px}
+
+  .acc{border-top:1px solid var(--line)}
+  details{border-bottom:1px solid var(--line)}
+  summary{list-style:none;display:grid;grid-template-columns:1fr auto 28px;gap:18px;align-items:center;padding:22px 0;cursor:pointer}
+  summary::-webkit-details-marker{display:none}
+  summary h3{margin:0;font-family:var(--serif);font-weight:400;font-size:23px}
+  summary .pr{font-weight:600;white-space:nowrap}
+  summary .pl{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:.25s;font-size:18px;color:var(--sage)}
+  details[open] summary .pl{transform:rotate(45deg);background:var(--mint)}
+  .dbody{padding:0 0 24px;color:var(--muted);max-width:640px}
+  .dbody table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+  .dbody td{padding:8px 0;border-bottom:1px dashed var(--line)}
+  .dbody td:last-child{text-align:right;color:var(--ink);font-weight:500;white-space:nowrap}
+  .pnote{font-size:13px;color:var(--muted);margin-top:18px}
+
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+  @media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.steps{grid-template-columns:1fr}}
+  .step{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-size:30px;color:var(--sage);display:block;margin-bottom:8px}
+  .step b{display:block;margin-bottom:6px}
+  .step span{color:var(--muted);font-size:14.5px}
+
+  .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px}
+  @media(max-width:600px){.gal{grid-template-columns:repeat(2,1fr)}}
+
+  .revs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  @media(max-width:700px){.revs{grid-template-columns:1fr}}
+  .rev{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .rev p{margin:0 0 14px;font-family:var(--serif);font-weight:300;font-size:19px;line-height:1.45}
+  .rev span{font-size:13px;color:var(--muted)}
+
+  .book{display:grid;grid-template-columns:1fr 1.2fr;gap:40px}
+  @media(max-width:900px){.book{grid-template-columns:1fr}}
+  .contact dl{display:grid;grid-template-columns:100px 1fr;gap:10px 16px;margin:0}
+  .contact dt{color:var(--muted)}
+  .contact dd{margin:0;font-weight:500}
+  form{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:30px}
+  .f{display:block;font-size:13px;font-weight:600;margin-bottom:14px;color:var(--muted)}
+  .f input,.f select,.f textarea{display:block;width:100%;margin-top:6px;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:12px 14px;font:15px var(--sans);color:var(--ink)}
+  .f textarea{min-height:70px;resize:vertical}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:520px){.two{grid-template-columns:1fr}}
+  .hint{font-size:12.5px;color:var(--muted);margin:-6px 0 14px}
+  .consent{display:flex;gap:10px;font-size:13px;color:var(--muted);margin:6px 0 18px}
+  .consent input{width:18px;height:18px;accent-color:var(--ink);flex:none;margin-top:2px}
+  .err{display:none;color:#B3261E;font-size:13.5px;margin:-6px 0 12px}
+  .ok{display:none;margin-top:14px;background:var(--mint);border-radius:10px;padding:14px;font-size:14px}
+  footer{padding:30px 0 40px;font-size:13px;color:var(--muted)}
+  footer .inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="demo">Демо-версия сайта для Beauty Room · данные с Яндекс Карт</div>
+<div class="mtop"><a class="brand" href="#" style="font-size:22px">Beauty Room</a><a class="btn" href="#book">Записаться</a></div>
+
+<div class="layout">
+  <aside>
+    <a class="brand" href="#">Beauty Room<small>Косметология · Люберцы</small></a>
+    <nav id="side">
+      <a href="#top">Главная</a><a href="#doctor">Специалист</a><a href="#procedures">Процедуры и цены</a>
+      <a href="#visit">Как проходит приём</a><a href="#reviews">Отзывы</a><a href="#book">Запись и контакты</a>
+    </nav>
+    <a class="btn" href="#book">Записаться на консультацию</a>
+    <div class="side-foot"><a href="tel:+79063154549">+7 (906) 315-45-49</a>Весенняя ул., 10<br>ежедневно 10:00–18:00</div>
+  </aside>
+
+  <main>
+    <div class="warn">Имеются противопоказания. Необходима консультация специалиста</div>
+
+    <section class="hero" id="top">
+      <div class="inner hero-grid">
+        <div>
+          <div class="over">Инъекционная и аппаратная косметология</div>
+          <h1>Кожа, которая выглядит <i>отдохнувшей</i></h1>
+          <p>Камерный кабинет косметологии на Весенней улице. Начинаем с консультации: специалист изучает вашу кожу, объясняет каждый этап и подбирает программу, которая подходит именно вам.</p>
+          <div class="btns"><a class="btn" href="#book">Записаться на консультацию</a><a class="btn ghost" href="#procedures">Процедуры и цены</a></div>
+        </div>
+        <div class="hero-img">
+          <img src="https://avatars.mds.yandex.net/get-altay/17863912/2a0000019adde4148c3a7b5bc6e9091318d1/XXL" alt="Кабинет Beauty Room">
+          <div class="chip"><b>6 отзывов</b>на Яндексе — все на 5 звёзд</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="doctor">
+      <div class="inner">
+        <div class="over">Специалист</div>
+        <h2>Ваш косметолог — <i>Фатима</i></h2>
+        <div class="doc">
+          <img src="https://avatars.mds.yandex.net/get-altay/17649278/2a0000019adde41180b808aababcc7f1185b/XXL" alt="Кабинет косметолога" loading="lazy">
+          <div>
+            <h3>Фатима</h3>
+            <div class="role">Косметолог</div>
+            <ul>
+              <li>Подробно объясняет все этапы процедуры до начала</li>
+              <li>Подбирает процедуры под чувствительную и «капризную» кожу</li>
+              <li>Делает процедуры аккуратно и максимально комфортно</li>
+            </ul>
+            <div class="lic">Лицензия на медицинскую деятельность: <mark class="fill">№ [______] от [__.__.____], выдана [______]</mark></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="procedures">
+      <div class="inner">
+        <div class="over">Процедуры и цены</div>
+        <h2>Что мы <i>делаем</i></h2>
+        <div class="acc">
+          <details open>
+            <summary><h3>Биоревитализация</h3><span class="pr">от 9 800 ₽</span><span class="pl">+</span></summary>
+            <div class="dbody">Глубокое увлажнение кожи препаратами на основе гиалуроновой кислоты. Есть программы для сияния кожи, против пигментации и для проблемной кожи. Препарат подбирается на консультации.
+              <table><tr><td>Программы для лица</td><td>9 800–15 000 ₽</td></tr><tr><td>Программа против пигментации</td><td>10 000 ₽</td></tr><tr><td>Программа для проблемной кожи</td><td>10 000 ₽</td></tr></table></div>
+          </details>
+          <details>
+            <summary><h3>Плазмолифтинг</h3><span class="pr">от 5 000 ₽</span><span class="pl">+</span></summary>
+            <div class="dbody">Процедура с использованием собственной плазмы. Гости отмечают быструю реабилитацию и заметный результат уже после первого раза.
+              <table><tr><td>Лицо</td><td>10 000 ₽</td></tr><tr><td>Кожа головы</td><td>8 000 ₽</td></tr><tr><td>Шея</td><td>5 000 ₽</td></tr><tr><td>Руки</td><td>5 000 ₽</td></tr></table></div>
+          </details>
+          <details>
+            <summary><h3>Мезотерапия зоны вокруг глаз</h3><span class="pr">от 6 000 ₽</span><span class="pl">+</span></summary>
+            <div class="dbody">Для деликатной зоны вокруг глаз: свежий вид и меньше признаков усталости.
+              <table><tr><td>Программы для зоны вокруг глаз</td><td>6 000–12 000 ₽</td></tr></table></div>
+          </details>
+          <details>
+            <summary><h3>Коррекция фигуры</h3><span class="pr">от 6 000 ₽</span><span class="pl">+</span></summary>
+            <div class="dbody">Инъекционные программы для коррекции локальных зон тела — только после консультации.
+              <table><tr><td>Комплекс по телу</td><td>6 000 ₽</td></tr><tr><td>Программа «Стройность»</td><td>16 000 ₽</td></tr></table></div>
+          </details>
+          <details>
+            <summary><h3>Ботулинотерапия</h3><span class="pr">300 ₽ / ед.</span><span class="pl">+</span></summary>
+            <div class="dbody">Коррекция мимических морщин. Количество единиц определяет врач на консультации.</div>
+          </details>
+          <details>
+            <summary><h3>Капельные и инъекционные программы</h3><span class="pr">от 450 ₽</span><span class="pl">+</span></summary>
+            <div class="dbody">Проводятся по назначению специалиста.
+              <table><tr><td>Внутримышечная инъекция</td><td>450 ₽</td></tr><tr><td>Внутривенная капельница</td><td>2 800 ₽</td></tr><tr><td>Капельница «Золушка»</td><td>8 000 ₽</td></tr></table></div>
+          </details>
+        </div>
+        <p class="pnote">Цены — с карточки организации на Яндекс Картах, итоговую стоимость и план процедур определяет специалист на консультации. Имеются противопоказания.</p>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="inner">
+        <div class="over">Приём</div>
+        <h2>Как проходит <i>первый визит</i></h2>
+        <div class="steps">
+          <div class="step"><b>Консультация</b><span>Обсуждаем задачу, состояние кожи и противопоказания.</span></div>
+          <div class="step"><b>План</b><span>Подбираем процедуру и препарат, объясняем каждый этап.</span></div>
+          <div class="step"><b>Процедура</b><span>Аккуратно и комфортно, в спокойной обстановке.</span></div>
+          <div class="step"><b>Уход после</b><span>Даём рекомендации и назначаем контрольный визит.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0;border:0">
+      <div class="inner" style="padding-top:80px">
+        <div class="gal">
+          <img src="https://avatars.mds.yandex.net/get-altay/14917207/2a0000019adde4148df5a6d5dd9dc381bb5b/XXL" alt="" loading="lazy">
+          <img src="https://avatars.mds.yandex.net/get-altay/16374562/2a0000019adde413b56e3fde43d5d58cab42/XXL" alt="" loading="lazy">
+          <img src="https://avatars.mds.yandex.net/get-altay/18396981/2a0000019adde41443a3bdd309028423825c/XXL" alt="" loading="lazy">
+          <img src="https://avatars.mds.yandex.net/get-altay/17021023/2a0000019adde41490ed1e1b1782e74e52a1/XXL" alt="" loading="lazy">
+          <img src="https://avatars.mds.yandex.net/get-altay/17018388/2a000001a0657497b2523f24433ea5f67197/XXL" alt="" loading="lazy">
+          <img src="https://avatars.mds.yandex.net/get-altay/16312016/2a0000019adad984b525742a5999a983774a/XXL" alt="" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="inner">
+        <div class="over">Отзывы с Яндекс Карт</div>
+        <h2>Что говорят <i>пациенты</i></h2>
+        <div class="revs">
+          <div class="rev"><p>«Фатима подробно и понятно рассказала о всех этапах процедуры, ответила на все мои вопросы».</p><span>Екатерина Щекотова · плазмотерапия</span></div>
+          <div class="rev"><p>«У меня очень капризная кожа, но доктор смогла подобрать те процедуры, которые действительно сработали».</p><span>Эльнара · 7 января</span></div>
+          <div class="rev"><p>«Профессиональный подход, приятная атмосфера и отличный результат после процедур».</p><span>Рамила Кутепова · 7 января</span></div>
+          <div class="rev"><p>«Очень чуткий подход к пациентам, аккуратно и профессионально выполняет процедуры».</p><span>Елена Юдина · 23 октября 2025</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="book">
+      <div class="inner">
+        <div class="over">Запись</div>
+        <h2>Запишитесь на <i>консультацию</i></h2>
+        <div class="book">
+          <div class="contact">
+            <dl>
+              <dt>Телефон</dt><dd><a href="tel:+79063154549">+7 (906) 315-45-49</a></dd>
+              <dt>Адрес</dt><dd>Люберцы, Весенняя ул., 10</dd>
+              <dt>Рядом</dt><dd>ост. «Весенняя улица» — 59 м</dd>
+              <dt>Часы</dt><dd>Ежедневно 10:00–18:00</dd>
+            </dl>
+          </div>
+          <form id="form" novalidate>
+            <div class="two">
+              <label class="f">Имя<input name="name" autocomplete="given-name"></label>
+              <label class="f">Телефон<input name="phone" type="tel" autocomplete="tel" placeholder="+7"></label>
+            </div>
+            <div class="two">
+              <label class="f">Тема визита
+                <select name="service"><option>Консультация косметолога</option><option>Уход за кожей лица</option><option>Зона вокруг глаз</option><option>Коррекция фигуры</option><option>Пока не знаю</option></select>
+              </label>
+              <label class="f">Желаемая дата<input name="date" type="date"></label>
+            </div>
+            <label class="f">Удобное время для звонка<input name="comment" placeholder="Например, после 15:00"></label>
+            <p class="hint">Пожалуйста, не пишите в заявке сведения о здоровье — их обсудим лично на консультации.</p>
+            <label class="consent"><input type="checkbox" name="consent">
+              <span>Даю <a href="soglasie.html" target="_blank">согласие на обработку персональных данных</a> и ознакомлен(а) с <a href="politika.html" target="_blank">политикой обработки персональных данных</a>.</span></label>
+            <div class="err" id="err"></div>
+            <button class="btn" type="submit" style="width:100%">Отправить заявку</button>
+            <div class="ok" id="ok"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="inner">
+        <span>© Beauty Room, Люберцы. Имеются противопоказания, необходима консультация специалиста.</span>
+        <span><a href="politika.html">Политика обработки ПДн</a> · <a href="soglasie.html">Согласие на обработку ПДн</a></span>
+      </div>
+    </footer>
+  </main>
+</div>
+
+<script>
+const links=[...document.querySelectorAll('#side a')];
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));}}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('main section[id]').forEach(s=>obs.observe(s));
+
+const form=document.getElementById('form'), err=document.getElementById('err'), ok=document.getElementById('ok');
+form.addEventListener('submit',e=>{
+  e.preventDefault(); err.style.display='none';
+  const d=new FormData(form), digits=(d.get('phone')||'').replace(/\D/g,'');
+  let m='';
+  if(!d.get('name').trim()) m='Укажите имя.';
+  else if(digits.length<10) m='Проверьте номер телефона.';
+  else if(!form.consent.checked) m='Без согласия на обработку персональных данных заявку принять нельзя.';
+  if(m){err.textContent=m;err.style.display='block';return;}
+  ok.innerHTML='Демо-версия: заявка никуда не отправлена. В рабочей версии она сразу придёт в кабинет. Записаться сейчас — <a href="tel:+79063154549">+7 (906) 315-45-49</a>.';
+  ok.style.display='block'; form.reset();
+});
+</script>
+</body>
+</html>
